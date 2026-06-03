@@ -1,0 +1,17 @@
+{
+  "name": "YDK Clipboard",
+  "short_name": "YDK Clip",
+  "description": "Copy Yu-gi-oh decks from YGOPRODeck to paste in Yugioh Omega",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0a0e1a",
+  "icons": [
+    {
+      "src": "apple-touch-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
